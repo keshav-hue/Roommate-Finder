@@ -1,0 +1,16 @@
+# Dependencies (tracked by mistake historically — do not add new ones)
+node_modules/
+
+# Environment variables — never commit secrets
+.env
+.env.*
+
+# OS junk
+.DS_Store
+
+# Build output
+dist/
+build/
+
+# Logs
+*.log
